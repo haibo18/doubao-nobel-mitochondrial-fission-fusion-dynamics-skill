@@ -1,0 +1,5 @@
+name = "doubao-nobel-mitochondrial-fission-fusion-dynamics-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
